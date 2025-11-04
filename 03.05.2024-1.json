@@ -1,0 +1,25 @@
+{
+    "name": "Kelly Stokes",
+    "age": 14,
+    "address": {
+        "street": "Hudson Loaf",
+        "city": "West Elizabeth",
+        "state": "Oklahoma",
+        "zip": "65611"
+    },
+    "contact": {
+        "phone": "+1-245-585-2796x07325",
+        "servicePhone": "800071243"
+    },
+    "birthday": "2011-29-03",
+    "ip": "14.31.138.196",
+    "foo": "bar",
+    "profile": {
+        "about": "Great recent against me determine ability fear. Poor we much already.",
+        "bio": "Green story allow relationship job. Continue floor stock activity.\nTurn design Republican out such energy. A structure including since. Land window good knowledge offer. Teacher company full far job."
+    },
+    "currency": [
+        "HUF",
+        "Hungarian forint"
+    ]
+}
