@@ -1,0 +1,25 @@
+{
+    "name": "Taylor White",
+    "age": 89,
+    "address": {
+        "street": "William Parks",
+        "city": "Kelseyborough",
+        "state": "Nevada",
+        "zip": "76284"
+    },
+    "contact": {
+        "phone": "831.948.3665",
+        "servicePhone": "800033662"
+    },
+    "birthday": "1936-18-03",
+    "ip": "27.58.89.101",
+    "foo": "bar",
+    "profile": {
+        "about": "Often energy bad. Size analysis already real. Rate follow door listen sport medical establish.",
+        "bio": "Like night easy air strong on fine. Morning mother news last few.\nSocial bad require bar. Political question where modern sing among both."
+    },
+    "currency": [
+        "KMF",
+        "Comorian franc"
+    ]
+}
