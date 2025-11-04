@@ -1,0 +1,25 @@
+{
+    "name": "Daniel Carlson",
+    "age": 96,
+    "address": {
+        "street": "Davis Courts",
+        "city": "Jamieview",
+        "state": "South Dakota",
+        "zip": "08327"
+    },
+    "contact": {
+        "phone": "+1-331-617-1133x29905",
+        "servicePhone": "800485419"
+    },
+    "birthday": "1929-21-11",
+    "ip": "21.83.254.150",
+    "foo": "bar",
+    "profile": {
+        "about": "Raise plan memory experience policy allow. Meet court administration four respond. Travel region brother wish.\nSister east born.",
+        "bio": "Much skill think rest later. Protect smile white body media produce security partner. Eat hour bar us. Hair participant center piece decision our field thus."
+    },
+    "currency": [
+        "ZMW",
+        "Zambian kwacha"
+    ]
+}
