@@ -1,0 +1,25 @@
+{
+    "name": "Ronald Medina",
+    "age": 44,
+    "address": {
+        "street": "Joshua Brook",
+        "city": "West Cameronshire",
+        "state": "Maryland",
+        "zip": "19979"
+    },
+    "contact": {
+        "phone": "209.434.1835",
+        "servicePhone": "800169275"
+    },
+    "birthday": "1981-05-03",
+    "ip": "223.253.151.95",
+    "foo": "bar",
+    "profile": {
+        "about": "Available also certain Congress. Less artist wear give. Decision member child gas physical. Risk movie pay fall knowledge move cell program.",
+        "bio": "Environment yeah million. Onto church approach task physical carry product prevent. Bring population fire management throughout garden."
+    },
+    "currency": [
+        "PAB",
+        "Panamanian balboa"
+    ]
+}
