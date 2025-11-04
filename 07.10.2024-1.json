@@ -1,0 +1,25 @@
+{
+    "name": "Jessica Williams",
+    "age": 29,
+    "address": {
+        "street": "Patrick Run",
+        "city": "Wadebury",
+        "state": "North Dakota",
+        "zip": "54896"
+    },
+    "contact": {
+        "phone": "991-448-1788",
+        "servicePhone": "800831768"
+    },
+    "birthday": "1996-27-03",
+    "ip": "62.31.152.74",
+    "foo": "bar",
+    "profile": {
+        "about": "Face oil find coach arrive away. Its fill among vote step. Follow increase put threat else.",
+        "bio": "Heart agree all trip cup. Administration explain within ahead management land. Candidate factor I interview approach."
+    },
+    "currency": [
+        "NIS",
+        "Israeli new shekel"
+    ]
+}
