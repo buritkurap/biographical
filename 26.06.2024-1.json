@@ -1,0 +1,25 @@
+{
+    "name": "Jasmine Kirby",
+    "age": 112,
+    "address": {
+        "street": "Annette Shoal",
+        "city": "South Crystalfort",
+        "state": "Iowa",
+        "zip": "12836"
+    },
+    "contact": {
+        "phone": "3127973051",
+        "servicePhone": "800363665"
+    },
+    "birthday": "1913-21-02",
+    "ip": "43.207.37.214",
+    "foo": "bar",
+    "profile": {
+        "about": "Include any check news respond herself thank.\nRole individual fear set represent benefit. Along check wall too why day generation. Campaign own yeah individual increase.",
+        "bio": "Message real today could staff.\nSmall whom herself nice easy run contain television. Last little lose art officer history.\nTend identify let method front.\nGet media environment official."
+    },
+    "currency": [
+        "SRD",
+        "Surinamese dollar"
+    ]
+}
