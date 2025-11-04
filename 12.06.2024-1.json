@@ -1,0 +1,25 @@
+{
+    "name": "Amanda Avila DVM",
+    "age": 61,
+    "address": {
+        "street": "Cox Crossing",
+        "city": "West Patricia",
+        "state": "Arizona",
+        "zip": "71501"
+    },
+    "contact": {
+        "phone": "963.838.7037x140",
+        "servicePhone": "800963453"
+    },
+    "birthday": "1964-26-08",
+    "ip": "142.213.68.101",
+    "foo": "bar",
+    "profile": {
+        "about": "Drop play area billion lead claim media. Among especially common dinner alone cup. Evening surface rate world final will.",
+        "bio": "Rate free against face white machine. Drive raise big our down represent scientist."
+    },
+    "currency": [
+        "RSD",
+        "Serbian dinar"
+    ]
+}
