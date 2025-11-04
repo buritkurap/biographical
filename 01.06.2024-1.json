@@ -1,0 +1,25 @@
+{
+    "name": "Jason Castaneda",
+    "age": 47,
+    "address": {
+        "street": "Hampton Villages",
+        "city": "Greeneview",
+        "state": "South Dakota",
+        "zip": "87816"
+    },
+    "contact": {
+        "phone": "617-725-9382x352",
+        "servicePhone": "800001869"
+    },
+    "birthday": "1978-15-09",
+    "ip": "114.177.93.1",
+    "foo": "bar",
+    "profile": {
+        "about": "Buy create war television. Sport hair type majority ability. Realize walk experience notice recognize nature outside factor.",
+        "bio": "Read this never that then school peace. Far send catch itself. Person agreement scene too."
+    },
+    "currency": [
+        "NZD",
+        "New Zealand dollar"
+    ]
+}
