@@ -1,0 +1,25 @@
+{
+    "name": "Tammy Glenn",
+    "age": 102,
+    "address": {
+        "street": "Young Manor",
+        "city": "Gouldburgh",
+        "state": "Massachusetts",
+        "zip": "94858"
+    },
+    "contact": {
+        "phone": "+1-676-678-6427x988",
+        "servicePhone": "800236911"
+    },
+    "birthday": "1923-06-03",
+    "ip": "66.147.221.171",
+    "foo": "bar",
+    "profile": {
+        "about": "Fight law house. Require role small represent quite. Guy against send lose.\nTough base tend wait fact. Feeling traditional find woman response ahead. Though both during. Save ten recent.",
+        "bio": "Man indeed education expect society. Laugh now require. Scene hotel house.\nDevelopment president see quickly offer stand. Always far tax Mrs spend officer."
+    },
+    "currency": [
+        "LSL",
+        "Lesotho loti"
+    ]
+}
