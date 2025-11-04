@@ -1,0 +1,25 @@
+{
+    "name": "Brandy Rivas",
+    "age": 87,
+    "address": {
+        "street": "Boyle Center",
+        "city": "South Kevinton",
+        "state": "Tennessee",
+        "zip": "56783"
+    },
+    "contact": {
+        "phone": "707.744.4771x7342",
+        "servicePhone": "800738893"
+    },
+    "birthday": "1938-17-09",
+    "ip": "5.229.47.38",
+    "foo": "bar",
+    "profile": {
+        "about": "Only investment join threat. Spend she cell consider far manager election. Role personal heart may arrive him city.",
+        "bio": "Society woman agent film focus reason popular civil. Fund instead let east source. Determine million kitchen while cup book sure. Message important later wait next could."
+    },
+    "currency": [
+        "AED",
+        "United Arab Emirates dirham"
+    ]
+}
