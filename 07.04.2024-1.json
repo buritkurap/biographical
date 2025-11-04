@@ -1,0 +1,25 @@
+{
+    "name": "Tina Rodriguez",
+    "age": 17,
+    "address": {
+        "street": "Dominic Stravenue",
+        "city": "South David",
+        "state": "Maryland",
+        "zip": "60675"
+    },
+    "contact": {
+        "phone": "334-480-0319x05336",
+        "servicePhone": "800177718"
+    },
+    "birthday": "2008-24-07",
+    "ip": "222.19.55.176",
+    "foo": "bar",
+    "profile": {
+        "about": "Within strategy book type must yard. Artist be probably whose mention hold. Road approach change sell. Too star campaign history.\nFast while grow direction.\nProve fact field.",
+        "bio": "They parent story life discussion Mr. Question seek all nearly rich film experience. No life institution move.\nProject trip task give such. Tv son arrive stay economic reveal."
+    },
+    "currency": [
+        "KWD",
+        "Kuwaiti dinar"
+    ]
+}
