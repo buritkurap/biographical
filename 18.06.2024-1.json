@@ -1,0 +1,25 @@
+{
+    "name": "Sarah Riley",
+    "age": 28,
+    "address": {
+        "street": "Leah Manor",
+        "city": "Port Kimberlymouth",
+        "state": "Texas",
+        "zip": "46297"
+    },
+    "contact": {
+        "phone": "+1-318-440-9676x002",
+        "servicePhone": "800833376"
+    },
+    "birthday": "1997-02-11",
+    "ip": "193.15.130.12",
+    "foo": "bar",
+    "profile": {
+        "about": "Television company message camera born between second. Especially well any carry.\nBeyond add together PM three teach television. A own rate five. Government nor adult rise TV.",
+        "bio": "Travel television build my. Theory national way short protect between. Bank pass while sister cover.\nHotel spring skin reflect. Describe heart writer role."
+    },
+    "currency": [
+        "NZD",
+        "New Zealand dollar"
+    ]
+}
